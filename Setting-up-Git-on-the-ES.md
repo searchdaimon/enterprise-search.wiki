@@ -27,7 +27,7 @@ To generate a new SSH key, enter the code below. We want the default settings so
 
 No need to enter a passphrase.
 
-Display the newly generated public key
+Display the newly generated public key:
 <pre>cat ~/.ssh/id_rsa.pub</pre>
 
 ## Add your SSH key to GitHub
