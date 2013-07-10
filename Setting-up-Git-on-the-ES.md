@@ -75,4 +75,10 @@ Start by setting up your name and email. Replace your name and email address wit
 git config --global user.email "<b>you@example.com</b>"</pre>
 
 Setup Git and import the code from GitHub:
-<pre>sh script/setup-dev-github.sh</pre>
+<pre>
+git clone --no-checkout git@github.com:searchdaimon/enterprise-search.git /home/boitho/boithoTools.git
+mv /home/boitho/boithoTools.git/.git /home/boitho/boithoTools/
+cd /home/boitho/boithoTools/
+git reset --hard HEAD
+git pull
+</pre>
