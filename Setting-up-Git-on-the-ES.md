@@ -20,15 +20,19 @@ Go to the ES home directory.
 
 To generate a new SSH key, enter the code below. We want the default settings so when asked to enter a file in which to save the key, just press enter.
 
-<pre>ssh-keygen -t rsa -C "your_email@example.com"
+<pre>
+ssh-keygen -t rsa -C "your_email@example.com"
 # Creates a new ssh key, using the provided email as a label
 # Generating public/private rsa key pair.
-# Enter file in which to save the key (/c/Users/you/.ssh/id_rsa): [Press enter]</pre>
+# Enter file in which to save the key (/c/Users/you/.ssh/id_rsa): [Press enter]
+</pre>
 
 No need to enter a passphrase.
 
 Display the newly generated public key:
-<pre>cat ~/.ssh/id_rsa.pub</pre>
+<pre>
+cat ~/.ssh/id_rsa.pub
+</pre>
 
 ## Add your SSH key to GitHub
 
@@ -52,8 +56,10 @@ Start by going to https://github.com/searchdaimon/enterprise-search and press th
 You will then have to setup your repository on the ES.
 
 Start by setting up your name and email. Replace your name and email address with your own.
-<pre>git config --global user.name "<b>Your name</b>"
-git config --global user.email "<b>you@example.com</b>"</pre>
+<pre>
+git config --global user.name "<b>Your name</b>"
+git config --global user.email "<b>you@example.com</b>"
+</pre>
 
 Setup Git to use your forked repository. Replace git@github.com:<b>you</b>/enterprise-search.git with the correct path to your repository.
 
@@ -61,10 +67,12 @@ Setup Git to use your forked repository. Replace git@github.com:<b>you</b>/enter
 
 Setup the .git repository by running:
 
-<pre>mv /home/boitho/boithoTools.git/.git /home/boitho/boithoTools/
+<pre>
+mv /home/boitho/boithoTools.git/.git /home/boitho/boithoTools/
 cd /home/boitho/boithoTools/
 git reset --hard HEAD
-git pull</pre>
+git pull
+</pre>
 
 ## Method 2: You have direct access
 
