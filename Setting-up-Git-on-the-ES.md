@@ -1,8 +1,8 @@
-The normal way to develop on the ES core code is to create ones own private repository, known as a "fork" and then send changes back to Searchdaimon. Some trusted developers also have direct access.
+The normal way to develop on the ES core code is to create one’s own private repository, known as a "fork" and then send changes back to Searchdaimon. Some trusted developers also have direct access.
 
 # Up and running
 
-1. Obtain a running ES. Download an ES virtual machine image from http://www.searchdaimon.com/download/ or use on of the torrents in the torrent folder. Import and run on VMware/Xen/VirtualBox. Alternatively you can run a version on Amazon Web Services or install from an iso image.
+1. Obtain a running ES. Download an ES virtual machine image from http://www.searchdaimon.com/download/ or use on of the torrents in the torrent folder. Import and run on VMware/Xen/VirtualBox. Alternatively you can [run a version on Amazon Web Services](http://www.searchdaimon.com/platforms/amazon_elastic_compute_cloud_ec2/run_es_on_amazon_ec2/) or [install from an ISO image](http://www.searchdaimon.com/wiki/kickstart_installation).
 
 2. Log in as root (the password will be visible in the console). Use yum to setup the development environment and dependencies:  
 `yum install boitho-devel`
@@ -44,7 +44,7 @@ _( freely translated from https://help.github.com/articles/generating-ssh-keys )
 
 # Geting the code into the ES
 
-## Method 1: Forking the Searchdaimon reposetory
+## Method 1: Forking the Searchdaimon repository
 
 Start by going to https://github.com/searchdaimon/enterprise-search and press the Fork button to make your own private copy of the repository.
 
@@ -55,7 +55,7 @@ Start by setting up your name and email. Replace your name and email address wit
 <pre>git config --global user.name "<b>Your name</b>"
 git config --global user.email "<b>you@example.com</b>"</pre>
 
-Setup git to use your forked reposetory. Replace git@github.com:<b>you</b>/enterprise-search.git with the correct path to your reposetory.
+Setup Git to use your forked repository. Replace git@github.com:<b>you</b>/enterprise-search.git with the correct path to your repository.
 
 <pre>git clone --no-checkout git@github.com:<b>you</b>/enterprise-searcht.git /home/boitho/boithoTools.git</pre>
 
@@ -74,5 +74,5 @@ Start by setting up your name and email. Replace your name and email address wit
 <pre>git config --global user.name "<b>Your name</b>"
 git config --global user.email "<b>you@example.com</b>"</pre>
 
-Setup git and import the code from GitHub:
+Setup Git and import the code from GitHub:
 <pre>sh script/setup-dev-github.sh</pre>
