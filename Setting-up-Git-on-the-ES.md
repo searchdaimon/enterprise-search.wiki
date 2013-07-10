@@ -74,6 +74,11 @@ git reset --hard HEAD
 git pull
 </pre>
 
+### Optional 
+You may want to set the editor for writing commit messages to something more user friendlier than Vim if you are not familiar with it. For example nano: 
+
+`git config --global core.editor "nano"`
+
 ## Method 2: You have direct access
 
 If you are a member of the Searchdaimon core team you will have direct access.
@@ -90,3 +95,8 @@ cd /home/boitho/boithoTools/
 git reset --hard HEAD
 git pull
 </pre>
+
+### Optional 
+You may want to set the editor for writing commit messages to something more user friendlier than Vim if you are not familiar with it. For example nano:  
+
+`git config --global core.editor "nano"`
