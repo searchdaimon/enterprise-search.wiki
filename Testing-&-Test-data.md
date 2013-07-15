@@ -2,16 +2,6 @@
 
 Searchdaimon have collected some data set useful for testing. More information is available at: http://www.opentestsearch.com/test-sets/
 
-We recommend that you set up at least 2 different collection with data. For example by indexing the following with the Intranet connector:
-
-<pre>
-Collection name    Url
-Enwiki             http://datasets.opentestset.com/datasets/enwiki_2011/basic/
-Enronsmall         http://datasets.opentestset.com/datasets/Enron_files/basic/lay-k/
-</pre>
-
-You may want to set the "delay" option to 0 when you add you collection so the crawler gos as fast as possible.
-
 # Using attack.pl - batch runing querys
 
 The attack.pl is a script for running a list of queries on the ES. It is normally used before and after a change to see what impact the change had on search results. It takes a host name and a file with queries.
