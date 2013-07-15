@@ -1,11 +1,43 @@
-The normal way to develop on the ES core code is to create one’s own private repository, known as a "fork" and then send changes back to Searchdaimon. Some trusted developers also have direct access to the Searchdaimon Git repository.
+**This pages will get you started with developing on the ES. It is quit easy to get started as a developer because the ES can be run as virtual machine with all software installed, so all you need to do to get start developing is to setup the development environment by adding the development plugin, then checkout the source code with git.**
 
-# Up and running
+For working on the source code one normally create one’s own private Git repository, known as a "fork" and then send changes back to Searchdaimon. Some trusted developers also have direct access to the Searchdaimon Git repository.
 
-1. Start by obtain a running ES. For example by downloading an ES virtual machine image from http://www.searchdaimon.com/download/ or use one of the torrents in the [torrent folder](https://github.com/searchdaimon/enterprise-search/tree/master/torrents). Import and run on VMware/Xen/VirtualBox. Alternatively you can [run a version on Amazon Web Services](http://www.searchdaimon.com/platforms/amazon_elastic_compute_cloud_ec2/run_es_on_amazon_ec2/) or [install from an ISO image](http://www.searchdaimon.com/wiki/kickstart_installation).
+**Table of Contents**
 
-2. When you have a running ES access it thru the console and login as root (the password will be visible in the console). Use yum to setup the development environment and dependencies:  
+1. Getting an ES up and running
+2. Crawling some test data
+3. Setting up development environment and ssh login
+4. Seting up SSH communication to GitHub
+5. Geting the code into the ES
+6. Working with code
+7. Tips & tricks
+
+# Getting an ES up and running
+
+Start by obtain a running ES. For example by downloading an ES virtual machine image from http://www.searchdaimon.com/download/ or use one of the torrents in the [torrent folder](https://github.com/searchdaimon/enterprise-search/tree/master/torrents). Import and run on VMware/Xen/VirtualBox. Alternatively you can [run a version on Amazon Web Services](http://www.searchdaimon.com/platforms/amazon_elastic_compute_cloud_ec2/run_es_on_amazon_ec2/) or [install from an ISO image](http://www.searchdaimon.com/wiki/kickstart_installation).
+
+# Crawling some test data
+
+Before you can begin developing you will have to obtain some data to crawl so Searchdaimon have collected some data set useful for testing. More information about each one is available at http://www.opentestsearch.com/test-sets/ .
+
+Use the web based administrator interface on the ES to setup at least 2 different collection with data. For example by indexing the following with the Intranet connector:
+
+<pre>
+Collection name    Url
+Enwiki             http://datasets.opentestset.com/datasets/enwiki_2011/basic/
+Enronsmall         http://datasets.opentestset.com/datasets/Enron_files/basic/lay-k/
+</pre>
+
+You may want to set the "delay" option to 0 when you add you collection so the crawler gos as fast as possible.
+
+# Development environment and SSH login
+
+1. Access your ES thru the console and login as root (the password will be visible in the console). Use yum to setup the development environment and dependencies:  
 `yum install boitho-devel`
+
+2. Disable automatic updates. You must disable automatic updates to prevent that new official ES updates overwrites your changes. Open the searchdaimon.repo file for editing:  
+`nano -w /etc/yum.repos.d/searchdaimon.repo`  
+Find the [boitho-production] section and set it from “enabled=1” to “enabled=0”.
 
 3. Run the enable-root-login.sh to allow for ssh logins:  
 `sh /home/boitho/boithoTools/script/enable-root-login.sh`
@@ -105,3 +137,15 @@ git pull
 You may want to set the editor for writing commit messages to something more user friendlier than Vim if you are not familiar with it. For example nano:  
 
 `git config --global core.editor "nano"`
+
+# Working with code
+
+The basic steps to compiling the source code is to be loged in as the boitho user and cd to the /home/boitho/boithoTools/ folder. Then run `make` to make all or `make [binary]` to make a specific binary.
+
+Compile all the ES source code:  
+`make`
+
+# Tips & tricks
+### Firewall
+
+yum uses http and git has its own port at 9418, so remember to open ports 80 and 9418 if you have an external firewall.
