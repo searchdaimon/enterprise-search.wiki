@@ -145,6 +145,8 @@ The basic steps to compiling the source code is to be loged in as the boitho use
 Compile all the ES source code:  
 `make`
 
+More information is available at [[Overview of the code]].
+
 # Tips & tricks
 ### Firewall
 
