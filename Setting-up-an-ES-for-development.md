@@ -5,30 +5,16 @@ For working on the source code one normally create one’s own private Git repos
 **Table of Contents**
 
 1. Getting an ES up and running
-2. Crawling some test data
-3. Setting up development environment and ssh login
-4. Seting up SSH communication to GitHub
-5. Geting the code into the ES
-6. Working with code
+2. Setting up development environment and ssh login
+3. Seting up SSH communication to GitHub
+4. Geting the code into the ES
+5. Compiling the source code
+6. Crawling some test data
 7. Tips & tricks
 
 # Getting an ES up and running
 
 Start by obtain a running ES. For example by downloading an ES virtual machine image from http://www.searchdaimon.com/download/ or use one of the torrents in the [torrent folder](https://github.com/searchdaimon/enterprise-search/tree/master/torrents). Import and run on VMware/Xen/VirtualBox. Alternatively you can [run a version on Amazon Web Services](http://www.searchdaimon.com/platforms/amazon_elastic_compute_cloud_ec2/run_es_on_amazon_ec2/) or [install from an ISO image](http://www.searchdaimon.com/wiki/kickstart_installation).
-
-# Crawling some test data
-
-Before you can begin developing you will have to obtain some data to crawl so Searchdaimon have collected some data set useful for testing. More information about each one is available at http://www.opentestsearch.com/test-sets/ .
-
-Use the web based administrator interface on the ES to setup at least 2 different collection with data. For example by indexing the following with the Intranet connector:
-
-<pre>
-Collection name    Url
-Enwiki             http://datasets.opentestset.com/datasets/enwiki_2011/basic/
-Enronsmall         http://datasets.opentestset.com/datasets/Enron_files/basic/lay-k/
-</pre>
-
-You may want to set the "delay" option to 0 when you add you collection so the crawler gos as fast as possible.
 
 # Development environment and SSH login
 
@@ -138,7 +124,7 @@ You may want to set the editor for writing commit messages to something more use
 
 `git config --global core.editor "nano"`
 
-# Working with code
+# Compiling the source code
 
 The basic steps to compiling the source code is to be loged in as the boitho user and cd to the /home/boitho/boithoTools/ folder. Then run `make` to make all or `make [binary]` to make a specific binary.
 
@@ -146,6 +132,21 @@ Compile all the ES source code:
 `make`
 
 More information is available at [[Overview of the code]].
+
+# Crawling some test data
+
+Before you can begin developing you will have to obtain some data to crawl so Searchdaimon have collected some data set useful for testing. More information about each one is available at http://www.opentestsearch.com/test-sets/ .
+
+Use the web based administrator interface on the ES to setup at least 2 different collection with data. For example by indexing the following with the Intranet connector:
+
+<pre>
+Collection name    Url
+Enwiki             http://datasets.opentestset.com/datasets/enwiki_2011/basic/
+Enronsmall         http://datasets.opentestset.com/datasets/Enron_files/basic/lay-k/
+</pre>
+
+You may want to set the "delay" option to 0 when you add you collection so the crawler gos as fast as possible.
+
 
 # Tips & tricks
 ### Firewall
