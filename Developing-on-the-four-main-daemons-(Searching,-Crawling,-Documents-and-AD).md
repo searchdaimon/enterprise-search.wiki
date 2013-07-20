@@ -39,7 +39,7 @@ Do the actual searching. Get the queries to search for from cgi-bin/dispatcher_a
 The searchdbb daemon also have some command line option you should enable when running from the command line:
 
 * -f **F**ast startup. Skip thesaurus rebuild and index pre-chasing  
-* -s **S**ingle process. Will not create a new process for each query
+* -s **S**ingle process. Will not create a new process for each query nor use multiple threads
 
 Example:
 
@@ -47,8 +47,8 @@ Example:
 
 Now you can go to the search interface and search for something. Observe how the searchdbb daemon outputs debug info to the ssh console.
 
-##### valgrind
-Sometimes you may want to run [valgrind](http://valgrind.org/) to look for memory leeks and errors.
+##### Valgrind
+Sometimes you may want to run [Valgrind](http://valgrind.org/) to look for memory leeks and errors.
 
 Example:
 
@@ -64,7 +64,7 @@ The search kernel supports some command line arguments that may be useful when r
   </tr>
   <tr>
     <td><b>-m</b>&nbsp;<i>number</i></td>
-    <td><b>M</b>ax. The search kernel will exit after max <i>number</i> of queries. Normally <b>-m</b> are used with <b>-s</b> to run a certain number and querys and then exit so valgrind can do a full memory leek check</td>
+    <td><b>M</b>ax. The search kernel will exit after max <i>number</i> of queries. Normally <b>-m</b> are used with <b>-s</b> or <b>-t</b> to run a certain number and queries and then exit so valgrind can do a full memory leek check</td>
   </tr>
   <tr>
     <td><b>-l</b></td>
@@ -80,7 +80,11 @@ The search kernel supports some command line arguments that may be useful when r
   </tr>
   <tr>
     <td><b>-s</b></td>
-    <td><b>S</b>ingle. Do not fork for new connections</td>
+    <td><b>S</b>ingle. Do not fork for new connections nor use multiple threads</td>
+  </tr>
+  <tr>
+    <td><b>-t</b></td>
+    <td>Single with <b>T</b>hreads. Do not fork for new connections but will use multiple threads</td>
   </tr>
   <tr>
     <td><b>-f</b></td>
