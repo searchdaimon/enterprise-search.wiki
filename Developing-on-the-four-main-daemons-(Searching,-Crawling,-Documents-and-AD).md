@@ -120,8 +120,12 @@ Get told what to crawl and add the data to the index. Also handle lookups of sec
 
 `env BBLOGGER_APPENDERS=1 BBLOGGER_SEVERITY=5 bin/crawlManager2`
 
-# Document manager and converter - boitho-bbdn
+# Document manager - boitho-bbdn
 Get crawled documents from crawlManager2 and extract the text, makes thumbnails and add them to the repository. Another program will be told to index the repository later.
+
+### Plugins
+
+The document manager uses plugins to extract the text from the files is gets. Please see the main article for more information about them: [[Plugin: File filter]]
 
 ### Running from the command line
 
