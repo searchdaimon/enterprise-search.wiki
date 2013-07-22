@@ -31,6 +31,8 @@ File filters extracts text from files.
 
 A files filter can be written in any programing languages the creates something the ES can execute. Both binaries and scripts. You can also make a special crafted Perl module.
 
+More info is available at [[Plugin: File filter]]
+
 # The core code
 The core of the ES is written in C and is for the most part found in the src folder.
 
