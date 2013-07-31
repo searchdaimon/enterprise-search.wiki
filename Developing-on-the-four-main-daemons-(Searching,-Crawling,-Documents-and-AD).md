@@ -130,7 +130,7 @@ The crawler manager supports some command line arguments that may be useful when
   </tr>
   <tr>
     <td><b>-m</b>&nbsp;<i>number</i></td>
-    <td><b>M</b>ax. The search kernel will exit after max <i>number</i> of queries. Normally <b>-m</b> are used with <b>-s</b> to run a certain number and crawls and then exit so valgrind can do a full memory leek check</td>
+    <td><b>M</b>ax. Exit after max <i>number</i> of queries. Normally <b>-m</b> are used with <b>-s</b> to run a certain number and crawls and then exit so valgrind can do a full memory leek check</td>
   </tr>
   <tr>
     <td><b>-s</b></td>
@@ -149,6 +149,25 @@ The document manager uses plugins to extract the text from the files is gets. Pl
 ### Running from the command line
 
 `env BBLOGGER_APPENDERS=1 BBLOGGER_SEVERITY=5 bin/boitho-bbdn`
+
+### Command line arguments
+The crawler manager supports some command line arguments that may be useful when running it manually.
+
+<table border="0">
+  <tr>
+    <td>Argument&nbsp;&nbsp;&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>-m</b>&nbsp;<i>number</i></td>
+    <td><b>M</b>ax. Exit after max <i>number</i> of queries. Normally <b>-m</b> are used with <b>-s</b> to run a certain number and crawls and then exit so valgrind can do a full memory leek check</td>
+  </tr>
+  <tr>
+    <td><b>-s</b></td>
+    <td><b>S</b>ingle. Do not fork for new connections nor use multiple threads</td>
+  </tr>
+</table>
+
 
 # Active Directory integration - boithoad 
 Dedicated daemon for talking to Active Directory. The code will be a plugin for crawlManager2 some day.
