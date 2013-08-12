@@ -26,11 +26,11 @@ This will use each line in the meta/testqueries.txt as a query, and do a search 
 
 ### Testing non document related improvements
 
-Often developers want to do improvements that are not supposed to change which documents that are returned for any queries. For example an improvement that will speed up disk i/o shouldn't changes which documents that are returned for any queries. In thus cases it can be smart to record the numbers of hits for many queries, then do the changes, and then see if any search results has changed.
+Often developers want to do improvements that are not supposed to change which documents that are returned for queries. For example an improvement that will speed up disk i/o shouldn't changes which documents that are returned for any queries.
 
-If number of document has changed after you made the improvement the change may have some unintended consequences you are not aware of.
+If the number of document has changed after your improvement your change may have some unintended consequences you are not aware of. It is therefore recommended that you record the numbers of hits for a set of queries, do the change, and then see if any search results has changed.
 
-You can use the -s (silent) switch and pipe the results somewhere to accomplish that:
+You can use the -s (silent) switch and pipe the results to a file to help check for thus errors:
 
 `perl perl/attack.pl -s localhost meta/testqueries.txt > ~/attach.pre.txt`  
 Do changes, recompile etc.  
