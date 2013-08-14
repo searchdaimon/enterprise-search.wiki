@@ -151,4 +151,4 @@ You may want to set the "delay" option to 0 when you add you collection so the c
 # Tips & tricks
 ### Firewall
 
-yum uses http and git has its own port at 9418, so remember to open ports 80 and 9418 if you have an external firewall.
+yum uses http and git is tunneled over ssh, so remember to open ports 80 and 22 if you have an external firewall.
