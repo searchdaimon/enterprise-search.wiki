@@ -86,7 +86,7 @@ git config --global user.email "<b>you@example.com</b>"
 
 Setup Git to use your forked repository. Replace git@github.com:<b>you</b>/enterprise-search.git with the correct path to your repository.
 
-<pre>git clone --no-checkout git@github.com:<b>you</b>/enterprise-searcht.git /home/boitho/boithoTools.git</pre>
+<pre>git clone --no-checkout git@github.com:<b>you</b>/enterprise-search.git /home/boitho/boithoTools.git</pre>
 
 Setup the .git repository by running:
 
