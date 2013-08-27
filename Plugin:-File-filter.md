@@ -52,7 +52,7 @@ outputformat: textfile
 
 It tells the document manager that for each PDF file so shall it run the pdftotext binary located in its own folder. The pdftotext program will so make a new text file with the extracted text.
 
-This file filter has some test files, so you can try this out directly from the console by typing this from the [[boithoTools folder]]:  
+This file filter has some test files, so you can try this out directly from the console by typing this from the [[boithoTools folder|Overview-of-the-code#the-boithotools-folder]]:  
 
 `fileFilter/pdftotext/pdftotext fileFilter/pdftotext/test/dmca.pdf`
 
@@ -72,7 +72,7 @@ outputtype: stdio
 
 It tells the document manager that for each PNG file it shall run the [ImageMagicks identify](http://www.imagemagick.org/script/identify.php) program with some parameters and the file name. The  identify program will then output text on [stdio](https://en.wikipedia.org/wiki/C_file_input/output).
 
-This file filter also has some test files, so you can try this out directly from the console by typing this from the [[boithoTools folder]]:
+This file filter also has some test files, so you can try this out directly from the console by typing this from the [[boithoTools folder|Overview-of-the-code#the-boithotools-folder]]:
 
 `identify -ping -format "Geometry: %wx%h, Format: %m" fileFilter/identify/test/png_sample.png`
 
