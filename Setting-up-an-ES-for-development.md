@@ -124,15 +124,6 @@ You may want to set the editor for writing commit messages to something more use
 
 `git config --global core.editor "nano"`
 
-# Compiling the source code
-
-The basic steps to compiling the source code is to be loged in as the boitho user and cd to the /home/boitho/boithoTools/ folder. Then run `make` to make all or `make [binary]` to make a specific binary.
-
-Compile all the ES source code:  
-`make`
-
-More information is available at [[Overview of the code]].
-
 # Tips & tricks
 ### Firewall
 
