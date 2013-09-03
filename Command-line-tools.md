@@ -1,0 +1,67 @@
+![Aub article](https://raw.github.com/searchdaimon/enterprise-search/5f10395764f68eb3d69c8bd6d8d600f44287977e/doc/images/40px-Splitsection.png) **This article is a work in progress. You can help Searchdaimon by expanding it with information you know.**
+
+#Tools for interact with documents
+
+## rreadbb – Print information on all documents in a lot.
+The ES utilizes a system where 5000 documents are grouped together and stored in a "bucket" we call a "lot". The rreadbb tool prints out information on the documents in a lot.
+
+Example:
+`bin/rreadbb 1 Enronsmall`
+Print information about lot 1 in the Enronsmall collection.
+
+You can also use 0 as lot number to get all the lots in a collection.
+
+### Command line arguments
+
+<table border="0">
+  <tr>
+    <td>Argument&nbsp;&nbsp;&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>-h</b></td>
+    <td><b>h</b>tml. Print the content of the document</td>
+  </tr>
+  <tr>
+    <td><b>-a</b></td>
+    <td><b>a</b>cl. Print any Access control associated with the document.</td>
+  </tr>
+  <tr>
+    <td><b>-s</b></td>
+    <td><b>s</b>tatistics. Print statistics about the lot</td>
+  </tr>
+  <tr>
+    <td><b>-r</b></td>
+    <td><b>r</b>eponame. Use an alternative repository name</td>
+  </tr>
+</table>
+
+
+## PageInfobb - Print information about a single document
+
+Example:
+`bin/PageInfobb 481 Enronsmall`
+Prints information about document with the id 481 in the Enronsmall collection.
+
+### Command line arguments
+
+<table border="0">
+  <tr>
+    <td>Argument&nbsp;&nbsp;&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>-h</b></td>
+    <td><b>h</b>tml. Print the content of the document</td>
+  </tr>
+  <tr>
+    <td><b>-s</b></td>
+    <td><b>s</b>ummary. Print the text summary if we have it</td>
+  </tr>
+
+  <tr>
+    <td><b>-w</b></td>
+    <td><b>w</b>ords. Print all the words in the document</td>
+  </tr>
+</table>
+_Other options may also be available, pleas see the source code for more info_
