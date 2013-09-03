@@ -3,11 +3,11 @@
 #Tools for interact with documents
 
 ## rreadbb – Print information on all documents in a lot.
-The ES utilizes a system where 5000 documents are grouped together and stored in a "bucket" we call a "lot". The rreadbb tool prints out information on the documents in a lot.
+The ES utilizes a system where 5000 documents are grouped together and stored in a type of "bucket" we call a "lot". The rreadbb tool prints out information on the documents in a lot.
 
-Example:
-`bin/rreadbb 1 Enronsmall`
-Print information about lot 1 in the Enronsmall collection.
+Example:  
+Print information about lot 1 in the Enronsmall collection.  
+`bin/rreadbb 1 Enronsmall`  
 
 You can also use 0 as lot number to get all the lots in a collection.
 
@@ -20,28 +20,29 @@ You can also use 0 as lot number to get all the lots in a collection.
   </tr>
   <tr>
     <td><b>-h</b></td>
-    <td><b>h</b>tml. Print the content of the document</td>
+    <td><b>H</b>tml. Print the content of the document</td>
   </tr>
   <tr>
     <td><b>-a</b></td>
-    <td><b>a</b>cl. Print any Access control associated with the document.</td>
+    <td><b>A</b>cl. Print any Access control associated with the document.</td>
   </tr>
   <tr>
     <td><b>-s</b></td>
-    <td><b>s</b>tatistics. Print statistics about the lot</td>
+    <td><b>S</b>tatistics. Print statistics about the lot</td>
   </tr>
   <tr>
     <td><b>-r</b></td>
-    <td><b>r</b>eponame. Use an alternative repository name</td>
+    <td><b>R</b>eponame. Use an alternative repository name</td>
   </tr>
 </table>
 
 
 ## PageInfobb - Print information about a single document
 
-Example:
-`bin/PageInfobb 481 Enronsmall`
-Prints information about document with the id 481 in the Enronsmall collection.
+Example:  
+Prints information about document with the document id 481 in the Enronsmall collection.  
+`bin/PageInfobb 481 Enronsmall`  
+
 
 ### Command line arguments
 
@@ -52,16 +53,16 @@ Prints information about document with the id 481 in the Enronsmall collection.
   </tr>
   <tr>
     <td><b>-h</b></td>
-    <td><b>h</b>tml. Print the content of the document</td>
+    <td><b>H</b>tml. Print the content of the document</td>
   </tr>
   <tr>
     <td><b>-s</b></td>
-    <td><b>s</b>ummary. Print the text summary if we have it</td>
+    <td><b>S</b>ummary. Print the text summary if we have it</td>
   </tr>
 
   <tr>
     <td><b>-w</b></td>
-    <td><b>w</b>ords. Print all the words in the document</td>
+    <td><b>W</b>ords. Print all the words in the document</td>
   </tr>
 </table>
 _Other options may also be available, pleas see the source code for more info_
