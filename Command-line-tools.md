@@ -84,5 +84,5 @@ Print information about lot 1 in the Enronsmall collection.
 readIIndex prints out all document ids and other information stored in an [inverted index](https://en.wikipedia.org/wiki/Inverted_index) file.
 
 Example:  
-Prints all documenst in bucket 1 for the Enronsmall collection.     
+Prints all documents in bucket 1 for the Enronsmall collection.     
 `bin/readIIndex /boithoData/lot/1/iindex/Enronsmall/Main/index/aa/1.txt`
