@@ -5,7 +5,7 @@ The ES utilizes a system where 5000 documents are grouped together and stored in
 
 To interact with document there is two basic tools; **rreadbb** for printing all documents and **PageInfobb** for getting extended information about a single document.
 
-## rreadbb – Print information on all documents in a lot.
+## rreadbb – Print information on all documents in a lot
 The rreadbb tool prints out information on the documents in a lot.
 
 Example:  
