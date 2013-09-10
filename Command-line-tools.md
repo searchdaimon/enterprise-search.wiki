@@ -1,9 +1,12 @@
 ![Aub article](https://raw.github.com/searchdaimon/enterprise-search/5f10395764f68eb3d69c8bd6d8d600f44287977e/doc/images/40px-Splitsection.png) **This article is a work in progress. You can help Searchdaimon by expanding it with information you know.**
 
 #Tools for interact with documents
+The ES utilizes a system where 5000 documents are grouped together and stored in a type of "bucket" we call a "lot".
+
+To interact with document there is two basic tools; **rreadbb** for printing all documents and **PageInfobb** for getting extended information about a single document.
 
 ## rreadbb – Print information on all documents in a lot.
-The ES utilizes a system where 5000 documents are grouped together and stored in a type of "bucket" we call a "lot". The rreadbb tool prints out information on the documents in a lot.
+The rreadbb tool prints out information on the documents in a lot.
 
 Example:  
 Print information about lot 1 in the Enronsmall collection.  
