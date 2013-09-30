@@ -97,6 +97,21 @@ git reset --hard HEAD
 git pull
 </pre>
 
+### Adding the main repository as upstream
+
+Add the main Searchdaimon repository as a source alos. That way you can easy get updates from the main Searchdaimon repository, but your changes gos to your own repository.
+
+<pre>
+git remote add upstream git@github.com:searchdaimon/enterprise-search.git
+</pre>
+
+Then in the further you may run this to merge changes from the main Searchdaimon repository into yours:
+
+<pre>
+git fetch upstream
+git merge upstream/master
+</pre>
+
 ### Optional 
 You may want to set the editor for writing commit messages to something more user friendlier than Vim if you are not familiar with it. For example nano: 
 
