@@ -1,8 +1,11 @@
-First install CPAN. As root do:  
+Many CPAN modules are available directly through the yum repository. You should start be using thus. However if the modules you need are not in the yum repository, you can install them directly from CPAN by using the CPAN shell.  
+
+First install the CPAN rpm package. As root do:  
 
 `yum install perl-CPAN`
 
-If you have a special setup (are using a proxy servers etc) you may want to run a manually configure, but it is normally safe to answer "no" to the "Are you ready for manual configuration?" question and trigger an autoconfigure.
+If you have a special setup (are using a proxy servers etc) you may want to run a manually configure, but it is normally safe to answer "no" to the "Are you ready for manual configuration?" question and trigger an autoconfigure.  
+
 Then use the following command to start the CPAN shell:  
 
 `/home/boitho/boithoTools/bin/perl -MCPAN -e shell`
