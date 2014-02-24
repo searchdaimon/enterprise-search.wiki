@@ -1,0 +1,12 @@
+First install CPAN. As root do:  
+
+`yum install perl-CPAN`
+
+If you have a special setup (are using a proxy servers etc) you may want to run a manually configure, but it is normally safe to answer "no" to the "Are you ready for manual configuration?" question and trigger an autoconfigure.
+Then use the following command to start the CPAN shell:  
+
+`/home/boitho/boithoTools/bin/perl -MCPAN -e shell`
+
+_The embedded version the ES is using is 32 bit version of Perl. But /usr/bin/perl is 64 bit. You may therefor experiences some differences in available CPAN modules if you develop scripts from the command line, and then later embed them in the crawler or usersystem._
+
+_To prevent this Perl with the same environment and with the same modules as the ES, using the /home/boitho/boithoTools/bin/perl binary._
