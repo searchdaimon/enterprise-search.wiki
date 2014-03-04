@@ -117,6 +117,13 @@ You may want to set the editor for writing commit messages to something more use
 
 `git config --global core.editor "nano"`
 
+### Compiling the source code
+
+Compile all the ES source code and restart the daemons by running:  
+`make`
+
+More information is available at: [[Compiling the source code]]
+
 ## Method 2: You have direct access
 
 If you are a member of the Searchdaimon core team you will have direct access.
@@ -138,6 +145,13 @@ git pull
 You may want to set the editor for writing commit messages to something more user friendlier than Vim if you are not familiar with it. For example nano:  
 
 `git config --global core.editor "nano"`
+
+### Compiling the source code
+
+Compile all the ES source code and restart the daemons by running:  
+`make`
+
+More information is available at: [[Compiling the source code]]
 
 # Tips & tricks
 ### Firewall
