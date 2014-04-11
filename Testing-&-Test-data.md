@@ -1,8 +1,8 @@
 # Test data
 
-Searchdaimon have collected some data set useful for testing. More information is available at: http://www.opentestsearch.com/test-sets/
+Searchdaimon have collected some data sets useful for testing. More information is available at http://www.opentestsearch.com/test-sets/ . We normally uses the "English Wikipedia as html files" for quick tests, and both the "English Wikipedia as html files", "Enron files" and "File samples" if one need to do a more thorough test.
 
-# Using attack.pl - batch runing querys
+# Using attack.pl - batch running queries
 
 The attack.pl is a script for running a list of queries on the ES. It is normally used before and after a change to see what impact the change had on search results. It takes a host name and a file with queries.
 
