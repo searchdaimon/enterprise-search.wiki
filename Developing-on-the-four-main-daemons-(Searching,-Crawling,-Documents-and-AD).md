@@ -38,8 +38,8 @@ Do the actual searching. Get the queries to search for from cgi-bin/dispatcher_a
 
 The searchdbb daemon also have some command line option you should enable when running from the command line:
 
-* -f **F**ast startup. Skip thesaurus rebuild and index pre-chasing  
-* -s **S**ingle process. Will not create a new process for each query nor use multiple threads
+* -f <b>F</b>ast startup. Skip thesaurus rebuild and index pre-chasing  
+* -s <b>S</b>ingle process. Will not create a new process for each query nor use multiple threads
 
 Example:
 
