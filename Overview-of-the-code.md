@@ -8,6 +8,14 @@ Compile all the ES source code:
 
 When we refers to folder in this guide it normally mean under the /home/boitho/boithoTools/ folder, so the src folder is /home/boitho/boithoTools/src . But folder name starting with / is of course on the root file system. So /dev is still /dev.
 
+### Major folders in /home/boitho/boithoTools/
+
+* End-user search interface: public_html/webclient2/
+* Administrator interface: cgi-bin/webadmin/
+* Source code: src
+* Crawlers: crawlers
+* Document format converters: fileFilter
+
 ## Plugins
 If you have the option to make a plugin to solve your task you should do so. By developed changes as plugins other parts of the system can be changed without interfering. Having them as plugins also makes it easier to move functions to other ESs.
 
