@@ -11,11 +11,11 @@ The ES has four main daemons that handle different tasks. They are all located i
 
 When developing on the ES core you may want to run one or more of the main daemons from the command line to see what debug information they produce. Running from the command line is also necessarily when using debugging tools like [GDB](http://en.wikipedia.org/wiki/GNU_Debugger) and [Valgrind](http://en.wikipedia.org/wiki/Valgrind).
 
-Most of the debug information is outputted thru a login library. It can either be discarded (the default), redirected to a file or printed on the console.
+Most of the debug information is outputted through a login library. It can either be discarded (the default), redirected to a file or printed on the console.
 To get the debug info printed on the console you have to set the environment flags BBLOGGER_APPENDERS to 1 and set the severity level BBLOGGER_SEVERITY.
 
 
-#### Stopp the existing instance
+#### Stop the existing instance from the admin panel
 Before you can run a daemon from the command line the already running instance must be stopped. Access the web admin panel, and under "Manage services" stop the ones you are planning to run manually.
 
 #### From where
