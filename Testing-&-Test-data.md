@@ -24,6 +24,19 @@ This will use each line in the meta/testqueries.txt as a query, and do a search 
 | "State and local officials"              | 0.12390 |         0 |  0 |
 </pre> 
 
+### Command line arguments
+
+<table border="0">
+  <tr>
+    <td>Argument&nbsp;&nbsp;&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><b>-u</b>&nbsp;<i>user</i></td>
+    <td><b>U</b>ser. Username and password separated with a “:”. For example <i>–u demo:12345</i></td>
+  </tr>
+</table>
+
 ### Testing non document related improvements
 
 Often developers want to do improvements that are not supposed to change which documents that are returned for queries. For example an improvement that will speed up disk i/o shouldn't changes which documents that are returned for any queries.
